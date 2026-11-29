@@ -1,43 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://zenmusicsystem.github.io/</loc>
     <lastmod>2026-11-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://zenmusicsystem.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://zenmusicsystem.github.io/"/>
     <image:image>
       <image:loc>https://zenmusicsystem.github.io/images/playlist-sommeil.jpg</image:loc>
-      <image:title>Sommeil Profond — fréquences Delta, podcast ZEN MUSIC SYSTEM</image:title>
+      <image:title>Sommeil Profond - frequences Delta, ZEN MUSIC SYSTEM</image:title>
     </image:image>
     <image:image>
       <image:loc>https://zenmusicsystem.github.io/images/playlist-focus.jpg</image:loc>
-      <image:title>Focus Ultime — ondes Gamma, concentration</image:title>
+      <image:title>Focus Ultime - ondes Gamma, concentration</image:title>
     </image:image>
     <image:image>
       <image:loc>https://zenmusicsystem.github.io/images/playlist-yoga.jpg</image:loc>
-      <image:title>Tai Chi &amp; Qi Gong — harmonie, équilibre, sérénité</image:title>
+      <image:title>Tai Chi et Qi Gong - harmonie, equilibre, serenite</image:title>
     </image:image>
     <image:image>
       <image:loc>https://zenmusicsystem.github.io/images/playlist-chansons.jpg</image:loc>
-      <image:title>Mantras Positifs — chansons françaises positives</image:title>
+      <image:title>Mantras Positifs - chansons positives</image:title>
     </image:image>
     <image:image>
       <image:loc>https://zenmusicsystem.github.io/images/playlist-nature.jpg</image:loc>
-      <image:title>Nature Apaisante — sons authentiques de la nature</image:title>
+      <image:title>Nature Apaisante - sons authentiques de la nature</image:title>
     </image:image>
     <image:image>
       <image:loc>https://zenmusicsystem.github.io/images/playlist-sport.jpg</image:loc>
-      <image:title>Performance Sportive — préparation mentale, effort</image:title>
+      <image:title>Performance Sportive - preparation mentale, effort</image:title>
     </image:image>
     <image:image>
       <image:loc>https://zenmusicsystem.github.io/images/playlist-guerison.jpg</image:loc>
-      <image:title>Musique Guérison — se reconnecter, se ressourcer</image:title>
+      <image:title>Musique Guerison - se reconnecter, se ressourcer</image:title>
     </image:image>
-      <image:image>
+    <image:image>
       <image:loc>https://zenmusicsystem.github.io/images/og-image.jpg</image:loc>
-      <image:title>ZEN MUSIC SYSTEM — musique 432 Hz, binaural et sons de la nature</image:title>
+      <image:title>ZEN MUSIC SYSTEM - musique 432 Hz, binaural et sons de la nature</image:title>
     </image:image>
   </url>
 </urlset>
