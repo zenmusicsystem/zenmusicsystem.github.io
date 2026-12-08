@@ -1,1 +1,17 @@
+name: Verification du site
 
+on:
+  push:
+    branches: [main]
+
+jobs:
+  fichiers:
+    name: Fichiers cites
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verification des fichiers
+        run: python tests/verifier_fichiers.py
